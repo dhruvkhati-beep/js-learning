@@ -1,2 +1,3 @@
 # js-learning
-today i start java script.
+Become a full stack Python developer. JavaScript is my first step for the frontend side.
+
