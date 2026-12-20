@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>cart qauntity</title>
+</head>
+<body>
+    <button onclick="console.log(`cart qauntity:${cartqauntity}`);">
+        show qauntity
+    </button>
+
+
+    <button onclick="cartqauntity+=1;
+    console.log(`cart qauntity:${cartqauntity}`)">
+    add to cart
+    </button> <!--isko aise bhi likh sakte hai or  cartqauntity=cartqauntity+3 aise bhi same result or bs dubbel ++ likh sakte hai-->
+
+
+
+    <button onclick="cartqauntity+=2; console.log(`cart qauntity:${cartqauntity}`)">+2</button>       <!--isko aise bhi likh sakte hai-->
+
+
+    <button onclick="cartqauntity=cartqauntity+3;console.log(`cart qauntity:${cartqauntity}`)">+3</button>
+
+
+    <button onclick="cartqauntity=0; console.log(`cart was reset`); console.log(`cart qauntity:${cartqauntity}`)">reset cart</button>
+    <script>
+        let cartqauntity = 0;
+    </script>
+</body>
+</html>
