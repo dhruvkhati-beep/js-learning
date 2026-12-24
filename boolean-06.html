@@ -8,6 +8,15 @@
 <body>
     
     <script>
+
+          // console.log(false && false)      //yaha per && ak logical operator hai dono value true tab true print.
+
+
+      // console.log(true || false);  // only one condition true honi .
+
+
+       
+     //  console.log(!true)   //value ko ulta karta hai (true → false)
         /*
       5 > 2
        console.log(5 =='5.00');
@@ -32,16 +41,40 @@
         );
        }
        */
+        
+       /*
+    
 
-       console.log(false && false)      //yaha per && ak logical operator hai dono value true tab true print.
+       if(5){
+        console.log('truthy');
+       }
+       const cartqauntity =5;
+       if(cartqauntity){
+        console.log(
+            'cart value is 5'
+        )
+       }
+       console.log(
+        '!0'
+       )
+       console.log('text'/5); // this is a NAN falsy value.
+       let variable1;
+          console.log(variable1) //this is a undefined falsy value ..
+        */
+        const result =  0 ? 'truthy' : 'falsy'  // 0 ak falsy value hai
+
+        console.log(result);
 
 
-       console.log(true || false);  // only one condition true honi .
+        false && console.log('hello');
 
+        const msg = 5 && 'hello';
+        console.log(msg);  // & operator
+         
 
-       
-       console.log(!true)   //value ko ulta karta hai (true → false)
-          
+        // underfined ak falsy valude hai
+        const currency = undefined || 'USD';  // || dono me se koi ak true honi dono true hai to fisrt wali choose.
+        console.log(currency);
 
     </script>
 </body>

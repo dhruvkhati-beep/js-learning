@@ -7,41 +7,77 @@
 </head>
 <body>
     <p>Rock Paper Scissor</p>  <!--yaha per const ak variable hai-->
+    
     <button onclick="const randomNumber = Math.random();
+        // Math.random() 0 se 1 ke beech number deta hai (1 kabhi nahi aata)
+ 
+          // let isliye kyunki value baad me badlegi
+
+      let computerMove = '' ;
        if (randomNumber >=0 && randomNumber < 1/ 3)
-       {
-        const computerMove = 'rock';
-        }
-        else if(randomNumber >=1/3  &&   randomNumber < 2/3){
-          const  computerMove='paper' ;}
+                {
+           computerMove = 'rock';
+                }
+        else if(randomNumber >=1/3  &&   randomNumber < 2/3)
+                {
+                 computerMove='paper' ;
+                }
 
-
-            else if (randomNumber  >=1/3 && randomNumber <3/3)
+            else if (randomNumber  >=2/3 && randomNumber <3/3)
             {
-              const  computerMove ='Scissor';
-            };"
+                 computerMove ='Scissor';
+            };
+           
+            
+            let result = '';    // Jeet, haar ya tie yahan store hoga
 
 
+              
+            // yaha per === ka matlab value aur data type dono bilkul same hain ya nahi 
+            if(computerMove === 'rock'){
+                 result  = 'tie....';    // Dono ki choice same hai to Tie
+            }
+            else if ( computerMove === 'paper'){  
+              result = 'you lose' ;    
+            }
+            else if (computerMove === 'Scissor')
+            {
+                 result = 'you win.';
+            }
+            //alert ak pop up banata hai
+            alert(`You picked rock. Computer picked ${computerMove}.  ${result}`);
+            "
             >Rock</button>  <!--math.random random number gen karta hai -->
 
 
 
 
     <button onclick="const randomnumber = Math.random();
+        let computermove = '';
      if (randomnumber >=0 && randomnumber < 1/3)
      {
-        console.log('rock');
+         computermove='rock';
      }
      else if (randomnumber >=1/3 && randomnumber <2/3)
        {
-        console.log('paper');
+        computermove='paper';
        }
-       else if ( randomnumber >= 1/3 && randomnumber<=3/3)
+       else if ( randomnumber >= 2/3 && randomnumber<=3/3)
        { 
-        console.log(
-            'Scissor'
-        )
-       }
+        computermove= 'Scissor';
+        
+       };
+        
+       let Result='';
+
+       if (computermove  ===  'Scissor')
+          Result='you lose';
+        else if (computermove === 'rock')
+           Result='you win ';
+          else if (computermove  === 'paper')
+          Result='tie.';
+
+         alert( `You picked paper. Computer ${computermove}. ${Result}.`)
 
      ">paper</button>
 
@@ -50,21 +86,32 @@
 
 
     <button  onclick="const randomnumbeR = Math.random();
+    let Computermove = ''; 
      if (randomnumbeR >=0 && randomnumbeR< 1/3)
      {
-        console.log('rock');
+        Computermove='rock';
      }
      else if (randomnumbeR >=1/3 && randomnumbeR <2/3)
        {
-        console.log('paper');
+         Computermove='paper';
        }
        else if ( randomnumbeR >= 1/3 && randomnumbeR<=3/3)
        { 
-        console.log(
-            'Scissor'
-        )
+         Computermove=
+            'Scissor';
+        
        }
 
+       let resulT = '';
+
+
+       if ( Computermove==='rock')
+           resulT='jeet gye babu';
+          else if (Computermove==='paper')
+            resulT='harr gye '
+          else if (  Computermove==='Scissor')
+            resulT='tie ho gya';
+           alert( `you pick Scissor. ${Computermove}.  ${resulT})      
      ">Scissor</button>
 </body>
 </html>
@@ -74,4 +121,4 @@
 &&   == jab dono conditions true hon
 ak logical operator hai 
 || or operator   = jab koi ek bhi condition true ho
-!  not ==  value ko ulta karta hai (true → false)   -->
+!  not ==  value ko ulta karta hai (true → false) -->
